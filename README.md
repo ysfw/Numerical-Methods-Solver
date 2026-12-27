@@ -34,9 +34,8 @@ Users enter linear systems or non-linear equations through an Angular interface,
 
 ## Demo
 
-[Watch the demo video (MP4)](docs/demo.mp4)
+https://github.com/user-attachments/assets/27186b19-46d4-4575-90c9-dbe97d0c4aa3
 
-Recorded against the live Angular frontend and Flask API (`1280×720`, ~82 s): matrix resizing, Gauss Elimination with step-by-step simulation, LU Decomposition (`doolittle`/`crout`/`cholesky`), Gauss-Seidel iteration with convergence check, Bisection with Matplotlib plotting on `x^3 - x - 2`, Newton-Raphson, and dark mode.
 
 ## Architecture and stack
 
