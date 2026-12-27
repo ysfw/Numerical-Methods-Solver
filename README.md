@@ -14,7 +14,7 @@ Full-stack web application for step-by-step numerical analysis built with Angula
   <img src="https://img.shields.io/badge/Tailwind%20CSS-3.4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS 3.4" />
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+" />
   <img src="https://img.shields.io/badge/Flask-3.0-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask 3.0" />
-  <img src="https://img.shields.io/badge/SymPy-1.12%2B-3B5526?style=flat-square&logo=sympy&logoColor=white" alt="SymPy" />
+  <img src="https://img.shields.io/badge/SymPy-1.12%2B-3B5526?style=flat-square" alt="SymPy" />
   <img src="https://img.shields.io/badge/NumPy-1.26%2B-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/Matplotlib-3.7%2B-11557C?style=flat-square" alt="Matplotlib" />
 </p>
